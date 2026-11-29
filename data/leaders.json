@@ -12,7 +12,21 @@
    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png",
    "teamAbbrev": "EDM",
    "position": "C",
-   "value": 60
+   "value": 62
+  },
+  {
+   "id": 8477934,
+   "firstName": {
+    "default": "Leon"
+   },
+   "lastName": {
+    "default": "Draisaitl"
+   },
+   "sweaterNumber": 29,
+   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477934.png",
+   "teamAbbrev": "EDM",
+   "position": "C",
+   "value": 50
   },
   {
    "id": 8478864,
@@ -29,20 +43,6 @@
    "value": 49
   },
   {
-   "id": 8477934,
-   "firstName": {
-    "default": "Leon"
-   },
-   "lastName": {
-    "default": "Draisaitl"
-   },
-   "sweaterNumber": 29,
-   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477934.png",
-   "teamAbbrev": "EDM",
-   "position": "C",
-   "value": 48
-  },
-  {
    "id": 8480803,
    "firstName": {
     "default": "Evan"
@@ -54,7 +54,7 @@
    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480803.png",
    "teamAbbrev": "EDM",
    "position": "D",
-   "value": 42
+   "value": 45
   },
   {
    "id": 8478398,
