@@ -57,18 +57,18 @@
    "value": 48
   },
   {
-   "id": 8478398,
+   "id": 8484801,
    "firstName": {
-    "default": "Kyle"
+    "default": "Macklin"
    },
    "lastName": {
-    "default": "Connor"
+    "default": "Celebrini"
    },
-   "sweaterNumber": 81,
-   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
-   "teamAbbrev": "WPG",
-   "position": "L",
-   "value": 38
+   "sweaterNumber": 71,
+   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+   "teamAbbrev": "SJS",
+   "position": "C",
+   "value": 39
   }
  ],
  "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8478402.jpg"
