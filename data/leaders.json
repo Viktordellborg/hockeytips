@@ -57,18 +57,18 @@
    "value": 48
   },
   {
-   "id": 8484801,
+   "id": 8481559,
    "firstName": {
-    "default": "Macklin"
+    "default": "Jack"
    },
    "lastName": {
-    "default": "Celebrini"
+    "default": "Hughes"
    },
-   "sweaterNumber": 71,
-   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-   "teamAbbrev": "SJS",
+   "sweaterNumber": 86,
+   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png",
+   "teamAbbrev": "NJD",
    "position": "C",
-   "value": 39
+   "value": 42
   }
  ],
  "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8478402.jpg"
