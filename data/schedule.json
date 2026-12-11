@@ -1,80 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-09",
-   "games": [
-    {
-     "id": 2026020496,
-     "startTimeUTC": "2026-12-10T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "NJD",
-      "placeName": {
-       "default": "New Jersey"
-      },
-      "commonName": {
-       "default": "Devils"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "DET",
-      "placeName": {
-       "default": "Detroit"
-      },
-      "commonName": {
-       "default": "Red Wings"
-      }
-     }
-    },
-    {
-     "id": 2026020497,
-     "startTimeUTC": "2026-12-10T00:30:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "DAL",
-      "placeName": {
-       "default": "Dallas"
-      },
-      "commonName": {
-       "default": "Stars"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "TOR",
-      "placeName": {
-       "default": "Toronto"
-      },
-      "commonName": {
-       "default": "Maple Leafs"
-      }
-     }
-    },
-    {
-     "id": 2026020498,
-     "startTimeUTC": "2026-12-10T02:30:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "LAK",
-      "placeName": {
-       "default": "Los Angeles"
-      },
-      "commonName": {
-       "default": "Kings"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "SJS",
-      "placeName": {
-       "default": "San Jose"
-      },
-      "commonName": {
-       "default": "Sharks"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "2026-12-10",
    "games": [
     {
@@ -1215,6 +1141,104 @@
       },
       "commonName": {
        "default": "Capitals"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "games": [
+    {
+     "id": 2026020547,
+     "startTimeUTC": "2026-12-17T00:30:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "PHI",
+      "placeName": {
+       "default": "Philadelphia",
+       "fr": "Philadelphie"
+      },
+      "commonName": {
+       "default": "Flyers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NYR",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Rangers"
+      }
+     }
+    },
+    {
+     "id": 2026020548,
+     "startTimeUTC": "2026-12-17T02:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "COL",
+      "placeName": {
+       "default": "Colorado"
+      },
+      "commonName": {
+       "default": "Avalanche"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NYI",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Islanders"
+      }
+     }
+    },
+    {
+     "id": 2026020549,
+     "startTimeUTC": "2026-12-17T02:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "ANA",
+      "placeName": {
+       "default": "Anaheim"
+      },
+      "commonName": {
+       "default": "Ducks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "VAN",
+      "placeName": {
+       "default": "Vancouver"
+      },
+      "commonName": {
+       "default": "Canucks"
+      }
+     }
+    },
+    {
+     "id": 2026020550,
+     "startTimeUTC": "2026-12-17T03:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "VGK",
+      "placeName": {
+       "default": "Vegas"
+      },
+      "commonName": {
+       "default": "Golden Knights"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "SJS",
+      "placeName": {
+       "default": "San Jose"
+      },
+      "commonName": {
+       "default": "Sharks"
       }
      }
     }
