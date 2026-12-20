@@ -1,219 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-19",
-   "games": [
-    {
-     "id": 2026020567,
-     "startTimeUTC": "2026-12-19T17:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "NJD",
-      "placeName": {
-       "default": "New Jersey"
-      },
-      "commonName": {
-       "default": "Devils"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "BOS",
-      "placeName": {
-       "default": "Boston"
-      },
-      "commonName": {
-       "default": "Bruins"
-      }
-     }
-    },
-    {
-     "id": 2026020568,
-     "startTimeUTC": "2026-12-19T18:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "FLA",
-      "placeName": {
-       "default": "Florida",
-       "fr": "Floride"
-      },
-      "commonName": {
-       "default": "Panthers"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "CGY",
-      "placeName": {
-       "default": "Calgary"
-      },
-      "commonName": {
-       "default": "Flames"
-      }
-     }
-    },
-    {
-     "id": 2026020569,
-     "startTimeUTC": "2026-12-19T20:30:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "EDM",
-      "placeName": {
-       "default": "Edmonton"
-      },
-      "commonName": {
-       "default": "Oilers"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "UTA",
-      "placeName": {
-       "default": "Utah"
-      },
-      "commonName": {
-       "default": "Mammoth"
-      }
-     }
-    },
-    {
-     "id": 2026020570,
-     "startTimeUTC": "2026-12-20T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "TOR",
-      "placeName": {
-       "default": "Toronto"
-      },
-      "commonName": {
-       "default": "Maple Leafs"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "TBL",
-      "placeName": {
-       "default": "Tampa Bay"
-      },
-      "commonName": {
-       "default": "Lightning"
-      }
-     }
-    },
-    {
-     "id": 2026020571,
-     "startTimeUTC": "2026-12-20T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "WSH",
-      "placeName": {
-       "default": "Washington"
-      },
-      "commonName": {
-       "default": "Capitals"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "STL",
-      "placeName": {
-       "default": "St. Louis"
-      },
-      "commonName": {
-       "default": "Blues"
-      }
-     }
-    },
-    {
-     "id": 2026020572,
-     "startTimeUTC": "2026-12-20T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "CBJ",
-      "placeName": {
-       "default": "Columbus"
-      },
-      "commonName": {
-       "default": "Blue Jackets"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "LAK",
-      "placeName": {
-       "default": "Los Angeles"
-      },
-      "commonName": {
-       "default": "Kings"
-      }
-     }
-    },
-    {
-     "id": 2026020573,
-     "startTimeUTC": "2026-12-20T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "MIN",
-      "placeName": {
-       "default": "Minnesota"
-      },
-      "commonName": {
-       "default": "Wild"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "MTL",
-      "placeName": {
-       "default": "Montréal"
-      },
-      "commonName": {
-       "default": "Canadiens"
-      }
-     }
-    },
-    {
-     "id": 2026020574,
-     "startTimeUTC": "2026-12-20T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "WPG",
-      "placeName": {
-       "default": "Winnipeg"
-      },
-      "commonName": {
-       "default": "Jets"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "DAL",
-      "placeName": {
-       "default": "Dallas"
-      },
-      "commonName": {
-       "default": "Stars"
-      }
-     }
-    },
-    {
-     "id": 2026020575,
-     "startTimeUTC": "2026-12-20T03:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "VAN",
-      "placeName": {
-       "default": "Vancouver"
-      },
-      "commonName": {
-       "default": "Canucks"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "SJS",
-      "placeName": {
-       "default": "San Jose"
-      },
-      "commonName": {
-       "default": "Sharks"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "2026-12-20",
    "games": [
     {
@@ -819,6 +606,266 @@
   {
    "date": "2026-12-25",
    "games": []
+  },
+  {
+   "date": "2026-12-26",
+   "games": [
+    {
+     "id": 2026020601,
+     "startTimeUTC": "2026-12-26T23:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "FLA",
+      "placeName": {
+       "default": "Florida",
+       "fr": "Floride"
+      },
+      "commonName": {
+       "default": "Panthers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "TBL",
+      "placeName": {
+       "default": "Tampa Bay"
+      },
+      "commonName": {
+       "default": "Lightning"
+      }
+     }
+    },
+    {
+     "id": 2026020602,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "BOS",
+      "placeName": {
+       "default": "Boston"
+      },
+      "commonName": {
+       "default": "Bruins"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NYI",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Islanders"
+      }
+     }
+    },
+    {
+     "id": 2026020603,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "BUF",
+      "placeName": {
+       "default": "Buffalo"
+      },
+      "commonName": {
+       "default": "Sabres"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NJD",
+      "placeName": {
+       "default": "New Jersey"
+      },
+      "commonName": {
+       "default": "Devils"
+      }
+     }
+    },
+    {
+     "id": 2026020604,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "MTL",
+      "placeName": {
+       "default": "Montréal"
+      },
+      "commonName": {
+       "default": "Canadiens"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "TOR",
+      "placeName": {
+       "default": "Toronto"
+      },
+      "commonName": {
+       "default": "Maple Leafs"
+      }
+     }
+    },
+    {
+     "id": 2026020606,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "CAR",
+      "placeName": {
+       "default": "Carolina",
+       "fr": "Caroline"
+      },
+      "commonName": {
+       "default": "Hurricanes"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "PIT",
+      "placeName": {
+       "default": "Pittsburgh"
+      },
+      "commonName": {
+       "default": "Penguins"
+      }
+     }
+    },
+    {
+     "id": 2026020607,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NSH",
+      "placeName": {
+       "default": "Nashville"
+      },
+      "commonName": {
+       "default": "Predators"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "DET",
+      "placeName": {
+       "default": "Detroit"
+      },
+      "commonName": {
+       "default": "Red Wings"
+      }
+     }
+    },
+    {
+     "id": 2026020608,
+     "startTimeUTC": "2026-12-27T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "MIN",
+      "placeName": {
+       "default": "Minnesota"
+      },
+      "commonName": {
+       "default": "Wild"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "WPG",
+      "placeName": {
+       "default": "Winnipeg"
+      },
+      "commonName": {
+       "default": "Jets"
+      }
+     }
+    },
+    {
+     "id": 2026020605,
+     "startTimeUTC": "2026-12-27T01:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "WSH",
+      "placeName": {
+       "default": "Washington"
+      },
+      "commonName": {
+       "default": "Capitals"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "CBJ",
+      "placeName": {
+       "default": "Columbus"
+      },
+      "commonName": {
+       "default": "Blue Jackets"
+      }
+     }
+    },
+    {
+     "id": 2026020609,
+     "startTimeUTC": "2026-12-27T03:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "CGY",
+      "placeName": {
+       "default": "Calgary"
+      },
+      "commonName": {
+       "default": "Flames"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "VAN",
+      "placeName": {
+       "default": "Vancouver"
+      },
+      "commonName": {
+       "default": "Canucks"
+      }
+     }
+    },
+    {
+     "id": 2026020610,
+     "startTimeUTC": "2026-12-27T03:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "LAK",
+      "placeName": {
+       "default": "Los Angeles"
+      },
+      "commonName": {
+       "default": "Kings"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "UTA",
+      "placeName": {
+       "default": "Utah"
+      },
+      "commonName": {
+       "default": "Mammoth"
+      }
+     }
+    },
+    {
+     "id": 2026020611,
+     "startTimeUTC": "2026-12-27T03:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "SJS",
+      "placeName": {
+       "default": "San Jose"
+      },
+      "commonName": {
+       "default": "Sharks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "VGK",
+      "placeName": {
+       "default": "Vegas"
+      },
+      "commonName": {
+       "default": "Golden Knights"
+      }
+     }
+    }
+   ]
   }
  ]
 }
