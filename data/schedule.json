@@ -1,10 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-23",
-   "games": []
-  },
-  {
    "date": "2026-12-24",
    "games": []
   },
@@ -855,6 +851,127 @@
       },
       "commonName": {
        "default": "Ducks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "TOR",
+      "placeName": {
+       "default": "Toronto"
+      },
+      "commonName": {
+       "default": "Maple Leafs"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "games": [
+    {
+     "id": 2026020637,
+     "startTimeUTC": "2026-12-30T21:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NYI",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Islanders"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "WSH",
+      "placeName": {
+       "default": "Washington"
+      },
+      "commonName": {
+       "default": "Capitals"
+      }
+     }
+    },
+    {
+     "id": 2026020638,
+     "startTimeUTC": "2026-12-31T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "FLA",
+      "placeName": {
+       "default": "Florida",
+       "fr": "Floride"
+      },
+      "commonName": {
+       "default": "Panthers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "BUF",
+      "placeName": {
+       "default": "Buffalo"
+      },
+      "commonName": {
+       "default": "Sabres"
+      }
+     }
+    },
+    {
+     "id": 2026020639,
+     "startTimeUTC": "2026-12-31T00:30:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "BOS",
+      "placeName": {
+       "default": "Boston"
+      },
+      "commonName": {
+       "default": "Bruins"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "EDM",
+      "placeName": {
+       "default": "Edmonton"
+      },
+      "commonName": {
+       "default": "Oilers"
+      }
+     }
+    },
+    {
+     "id": 2026020640,
+     "startTimeUTC": "2026-12-31T02:30:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "VAN",
+      "placeName": {
+       "default": "Vancouver"
+      },
+      "commonName": {
+       "default": "Canucks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "SEA",
+      "placeName": {
+       "default": "Seattle"
+      },
+      "commonName": {
+       "default": "Kraken"
+      }
+     }
+    },
+    {
+     "id": 2026020641,
+     "startTimeUTC": "2026-12-31T03:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "LAK",
+      "placeName": {
+       "default": "Los Angeles"
+      },
+      "commonName": {
+       "default": "Kings"
       }
      },
      "awayTeam": {
