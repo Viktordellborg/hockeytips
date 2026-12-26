@@ -1,10 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-25",
-   "games": []
-  },
-  {
    "date": "2026-12-26",
    "games": [
     {
@@ -1168,6 +1164,128 @@
       },
       "commonName": {
        "default": "Rangers"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "games": [
+    {
+     "id": 2026020650,
+     "startTimeUTC": "2027-01-01T19:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NSH",
+      "placeName": {
+       "default": "Nashville"
+      },
+      "commonName": {
+       "default": "Predators"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "FLA",
+      "placeName": {
+       "default": "Florida",
+       "fr": "Floride"
+      },
+      "commonName": {
+       "default": "Panthers"
+      }
+     }
+    },
+    {
+     "id": 2026020651,
+     "startTimeUTC": "2027-01-01T20:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "CHI",
+      "placeName": {
+       "default": "Chicago"
+      },
+      "commonName": {
+       "default": "Blackhawks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "BOS",
+      "placeName": {
+       "default": "Boston"
+      },
+      "commonName": {
+       "default": "Bruins"
+      }
+     }
+    },
+    {
+     "id": 2026020652,
+     "startTimeUTC": "2027-01-01T21:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "ANA",
+      "placeName": {
+       "default": "Anaheim"
+      },
+      "commonName": {
+       "default": "Ducks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NJD",
+      "placeName": {
+       "default": "New Jersey"
+      },
+      "commonName": {
+       "default": "Devils"
+      }
+     }
+    },
+    {
+     "id": 2026020653,
+     "startTimeUTC": "2027-01-01T21:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "SJS",
+      "placeName": {
+       "default": "San Jose"
+      },
+      "commonName": {
+       "default": "Sharks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "PHI",
+      "placeName": {
+       "default": "Philadelphia",
+       "fr": "Philadelphie"
+      },
+      "commonName": {
+       "default": "Flyers"
+      }
+     }
+    },
+    {
+     "id": 2026020654,
+     "startTimeUTC": "2027-01-01T23:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "PIT",
+      "placeName": {
+       "default": "Pittsburgh"
+      },
+      "commonName": {
+       "default": "Penguins"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "MIN",
+      "placeName": {
+       "default": "Minnesota"
+      },
+      "commonName": {
+       "default": "Wild"
       }
      }
     }
