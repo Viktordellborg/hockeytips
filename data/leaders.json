@@ -29,6 +29,20 @@
    "value": 68
   },
   {
+   "id": 8478864,
+   "firstName": {
+    "default": "Kirill"
+   },
+   "lastName": {
+    "default": "Kaprizov"
+   },
+   "sweaterNumber": 97,
+   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
+   "teamAbbrev": "MIN",
+   "position": "L",
+   "value": 56
+  },
+  {
    "id": 8480803,
    "firstName": {
     "default": "Evan"
@@ -43,20 +57,6 @@
    "value": 56
   },
   {
-   "id": 8478864,
-   "firstName": {
-    "default": "Kirill"
-   },
-   "lastName": {
-    "default": "Kaprizov"
-   },
-   "sweaterNumber": 97,
-   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
-   "teamAbbrev": "MIN",
-   "position": "L",
-   "value": 55
-  },
-  {
    "id": 8484801,
    "firstName": {
     "default": "Macklin"
@@ -68,7 +68,7 @@
    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
    "teamAbbrev": "SJS",
    "position": "C",
-   "value": 54
+   "value": 55
   }
  ],
  "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8478402.jpg"
