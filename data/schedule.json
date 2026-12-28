@@ -1,174 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-27",
-   "games": [
-    {
-     "id": 2026020612,
-     "startTimeUTC": "2026-12-27T20:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "CHI",
-      "placeName": {
-       "default": "Chicago"
-      },
-      "commonName": {
-       "default": "Blackhawks"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "PHI",
-      "placeName": {
-       "default": "Philadelphia",
-       "fr": "Philadelphie"
-      },
-      "commonName": {
-       "default": "Flyers"
-      }
-     }
-    },
-    {
-     "id": 2026020614,
-     "startTimeUTC": "2026-12-27T22:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "STL",
-      "placeName": {
-       "default": "St. Louis"
-      },
-      "commonName": {
-       "default": "Blues"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "NYR",
-      "placeName": {
-       "default": "New York"
-      },
-      "commonName": {
-       "default": "Rangers"
-      }
-     }
-    },
-    {
-     "id": 2026020613,
-     "startTimeUTC": "2026-12-27T23:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "CBJ",
-      "placeName": {
-       "default": "Columbus"
-      },
-      "commonName": {
-       "default": "Blue Jackets"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "EDM",
-      "placeName": {
-       "default": "Edmonton"
-      },
-      "commonName": {
-       "default": "Oilers"
-      }
-     }
-    },
-    {
-     "id": 2026020615,
-     "startTimeUTC": "2026-12-28T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "MTL",
-      "placeName": {
-       "default": "Montréal"
-      },
-      "commonName": {
-       "default": "Canadiens"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "DAL",
-      "placeName": {
-       "default": "Dallas"
-      },
-      "commonName": {
-       "default": "Stars"
-      }
-     }
-    },
-    {
-     "id": 2026020616,
-     "startTimeUTC": "2026-12-28T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "NJD",
-      "placeName": {
-       "default": "New Jersey"
-      },
-      "commonName": {
-       "default": "Devils"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "BOS",
-      "placeName": {
-       "default": "Boston"
-      },
-      "commonName": {
-       "default": "Bruins"
-      }
-     }
-    },
-    {
-     "id": 2026020617,
-     "startTimeUTC": "2026-12-28T00:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "NYI",
-      "placeName": {
-       "default": "New York"
-      },
-      "commonName": {
-       "default": "Islanders"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "OTT",
-      "placeName": {
-       "default": "Ottawa"
-      },
-      "commonName": {
-       "default": "Senators",
-       "fr": "Sénateurs"
-      }
-     }
-    },
-    {
-     "id": 2026020618,
-     "startTimeUTC": "2026-12-28T01:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "ANA",
-      "placeName": {
-       "default": "Anaheim"
-      },
-      "commonName": {
-       "default": "Ducks"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "COL",
-      "placeName": {
-       "default": "Colorado"
-      },
-      "commonName": {
-       "default": "Avalanche"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "2026-12-28",
    "games": [
     {
@@ -1356,6 +1188,127 @@
       },
       "commonName": {
        "default": "Islanders"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "games": [
+    {
+     "id": 2026020669,
+     "startTimeUTC": "2027-01-03T20:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "PIT",
+      "placeName": {
+       "default": "Pittsburgh"
+      },
+      "commonName": {
+       "default": "Penguins"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "EDM",
+      "placeName": {
+       "default": "Edmonton"
+      },
+      "commonName": {
+       "default": "Oilers"
+      }
+     }
+    },
+    {
+     "id": 2026020670,
+     "startTimeUTC": "2027-01-03T23:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NYR",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Rangers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "CBJ",
+      "placeName": {
+       "default": "Columbus"
+      },
+      "commonName": {
+       "default": "Blue Jackets"
+      }
+     }
+    },
+    {
+     "id": 2026020671,
+     "startTimeUTC": "2027-01-04T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "STL",
+      "placeName": {
+       "default": "St. Louis"
+      },
+      "commonName": {
+       "default": "Blues"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "CGY",
+      "placeName": {
+       "default": "Calgary"
+      },
+      "commonName": {
+       "default": "Flames"
+      }
+     }
+    },
+    {
+     "id": 2026020672,
+     "startTimeUTC": "2027-01-04T01:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "ANA",
+      "placeName": {
+       "default": "Anaheim"
+      },
+      "commonName": {
+       "default": "Ducks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "PHI",
+      "placeName": {
+       "default": "Philadelphia",
+       "fr": "Philadelphie"
+      },
+      "commonName": {
+       "default": "Flyers"
+      }
+     }
+    },
+    {
+     "id": 2026020673,
+     "startTimeUTC": "2027-01-04T01:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "SEA",
+      "placeName": {
+       "default": "Seattle"
+      },
+      "commonName": {
+       "default": "Kraken"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "VAN",
+      "placeName": {
+       "default": "Vancouver"
+      },
+      "commonName": {
+       "default": "Canucks"
       }
      }
     }
