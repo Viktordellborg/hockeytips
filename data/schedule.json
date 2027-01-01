@@ -1,197 +1,6 @@
 {
  "gameWeek": [
   {
-   "date": "2026-12-31",
-   "games": [
-    {
-     "id": 2026020642,
-     "startTimeUTC": "2026-12-31T19:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "OTT",
-      "placeName": {
-       "default": "Ottawa"
-      },
-      "commonName": {
-       "default": "Senators",
-       "fr": "Sénateurs"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "PIT",
-      "placeName": {
-       "default": "Pittsburgh"
-      },
-      "commonName": {
-       "default": "Penguins"
-      }
-     }
-    },
-    {
-     "id": 2026020643,
-     "startTimeUTC": "2026-12-31T19:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "DET",
-      "placeName": {
-       "default": "Detroit"
-      },
-      "commonName": {
-       "default": "Red Wings"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "CAR",
-      "placeName": {
-       "default": "Carolina",
-       "fr": "Caroline"
-      },
-      "commonName": {
-       "default": "Hurricanes"
-      }
-     }
-    },
-    {
-     "id": 2026020644,
-     "startTimeUTC": "2026-12-31T19:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "TBL",
-      "placeName": {
-       "default": "Tampa Bay"
-      },
-      "commonName": {
-       "default": "Lightning"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "MTL",
-      "placeName": {
-       "default": "Montréal"
-      },
-      "commonName": {
-       "default": "Canadiens"
-      }
-     }
-    },
-    {
-     "id": 2026020645,
-     "startTimeUTC": "2026-12-31T19:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "CBJ",
-      "placeName": {
-       "default": "Columbus"
-      },
-      "commonName": {
-       "default": "Blue Jackets"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "WSH",
-      "placeName": {
-       "default": "Washington"
-      },
-      "commonName": {
-       "default": "Capitals"
-      }
-     }
-    },
-    {
-     "id": 2026020646,
-     "startTimeUTC": "2026-12-31T20:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "VGK",
-      "placeName": {
-       "default": "Vegas"
-      },
-      "commonName": {
-       "default": "Golden Knights"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "STL",
-      "placeName": {
-       "default": "St. Louis"
-      },
-      "commonName": {
-       "default": "Blues"
-      }
-     }
-    },
-    {
-     "id": 2026020647,
-     "startTimeUTC": "2026-12-31T23:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "UTA",
-      "placeName": {
-       "default": "Utah"
-      },
-      "commonName": {
-       "default": "Mammoth"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "COL",
-      "placeName": {
-       "default": "Colorado"
-      },
-      "commonName": {
-       "default": "Avalanche"
-      }
-     }
-    },
-    {
-     "id": 2026020648,
-     "startTimeUTC": "2027-01-01T01:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "CGY",
-      "placeName": {
-       "default": "Calgary"
-      },
-      "commonName": {
-       "default": "Flames"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "WPG",
-      "placeName": {
-       "default": "Winnipeg"
-      },
-      "commonName": {
-       "default": "Jets"
-      }
-     }
-    },
-    {
-     "id": 2026020649,
-     "startTimeUTC": "2027-01-01T02:00:00Z",
-     "gameScheduleState": "OK",
-     "homeTeam": {
-      "abbrev": "DAL",
-      "placeName": {
-       "default": "Dallas"
-      },
-      "commonName": {
-       "default": "Stars"
-      }
-     },
-     "awayTeam": {
-      "abbrev": "NYR",
-      "placeName": {
-       "default": "New York"
-      },
-      "commonName": {
-       "default": "Rangers"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "2027-01-01",
    "games": [
     {
@@ -1239,6 +1048,244 @@
       },
       "commonName": {
        "default": "Stars"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "games": [
+    {
+     "id": 2026020694,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "DET",
+      "placeName": {
+       "default": "Detroit"
+      },
+      "commonName": {
+       "default": "Red Wings"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "UTA",
+      "placeName": {
+       "default": "Utah"
+      },
+      "commonName": {
+       "default": "Mammoth"
+      }
+     }
+    },
+    {
+     "id": 2026020695,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NJD",
+      "placeName": {
+       "default": "New Jersey"
+      },
+      "commonName": {
+       "default": "Devils"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "CBJ",
+      "placeName": {
+       "default": "Columbus"
+      },
+      "commonName": {
+       "default": "Blue Jackets"
+      }
+     }
+    },
+    {
+     "id": 2026020696,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "NYR",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Rangers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "CHI",
+      "placeName": {
+       "default": "Chicago"
+      },
+      "commonName": {
+       "default": "Blackhawks"
+      }
+     }
+    },
+    {
+     "id": 2026020697,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "PHI",
+      "placeName": {
+       "default": "Philadelphia",
+       "fr": "Philadelphie"
+      },
+      "commonName": {
+       "default": "Flyers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "TOR",
+      "placeName": {
+       "default": "Toronto"
+      },
+      "commonName": {
+       "default": "Maple Leafs"
+      }
+     }
+    },
+    {
+     "id": 2026020698,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "CAR",
+      "placeName": {
+       "default": "Carolina",
+       "fr": "Caroline"
+      },
+      "commonName": {
+       "default": "Hurricanes"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "PIT",
+      "placeName": {
+       "default": "Pittsburgh"
+      },
+      "commonName": {
+       "default": "Penguins"
+      }
+     }
+    },
+    {
+     "id": 2026020699,
+     "startTimeUTC": "2027-01-08T00:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "WPG",
+      "placeName": {
+       "default": "Winnipeg"
+      },
+      "commonName": {
+       "default": "Jets"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NSH",
+      "placeName": {
+       "default": "Nashville"
+      },
+      "commonName": {
+       "default": "Predators"
+      }
+     }
+    },
+    {
+     "id": 2026020700,
+     "startTimeUTC": "2027-01-08T01:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "CGY",
+      "placeName": {
+       "default": "Calgary"
+      },
+      "commonName": {
+       "default": "Flames"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "NYI",
+      "placeName": {
+       "default": "New York"
+      },
+      "commonName": {
+       "default": "Islanders"
+      }
+     }
+    },
+    {
+     "id": 2026020701,
+     "startTimeUTC": "2027-01-08T01:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "EDM",
+      "placeName": {
+       "default": "Edmonton"
+      },
+      "commonName": {
+       "default": "Oilers"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "FLA",
+      "placeName": {
+       "default": "Florida",
+       "fr": "Floride"
+      },
+      "commonName": {
+       "default": "Panthers"
+      }
+     }
+    },
+    {
+     "id": 2026020702,
+     "startTimeUTC": "2027-01-08T02:00:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "VAN",
+      "placeName": {
+       "default": "Vancouver"
+      },
+      "commonName": {
+       "default": "Canucks"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "TBL",
+      "placeName": {
+       "default": "Tampa Bay"
+      },
+      "commonName": {
+       "default": "Lightning"
+      }
+     }
+    },
+    {
+     "id": 2026020703,
+     "startTimeUTC": "2027-01-08T02:30:00Z",
+     "gameScheduleState": "OK",
+     "homeTeam": {
+      "abbrev": "VGK",
+      "placeName": {
+       "default": "Vegas"
+      },
+      "commonName": {
+       "default": "Golden Knights"
+      }
+     },
+     "awayTeam": {
+      "abbrev": "MIN",
+      "placeName": {
+       "default": "Minnesota"
+      },
+      "commonName": {
+       "default": "Wild"
       }
      }
     }
